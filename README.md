@@ -6,7 +6,7 @@ An end-to-end Indian Premier League (IPL) data analysis project covering **15 se
 
 ## 📊 Dashboard Preview
 ![IPL Data Analysis](IPL_Data_Analysis.png)
-![Player and Match Analysis](Player%20and%20Match_Analysis.png)
+![Player and Match Analysis](Player%20and%20%20Match_Analysis.png)
 
 ---
 
